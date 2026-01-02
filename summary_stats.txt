@@ -1,0 +1,4 @@
+Analysis Complete.
+Correlation (Sentiment vs PnL): -0.45838039127370045
+Merged Days: 6
+Total Trades Analyzed: 200851
